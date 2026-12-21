@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- ========== Royalty DLC-exclusive content ========== -->
+
+	<!-- EN: MedPod Lux -->
+	<MedPodLux.label>MedPod luxueux</MedPodLux.label>
+
+	<!-- EN: An advanced hospital bed that uses accelerated cellular regeneration to treat nearly all kinds of injuries and diseases, including regenerating missing organs and limbs.\n\nThis is an luxury model with gold-inlaid fittings and a gel-infused memory foam mattress, capable of faster diagnosis and treatment but requires higher power consumption. -->
+	<MedPodLux.description>Un lit médicalisé perfectionné qui utilise la régénération cellulaire accélérée pour traiter presque tous les types de blessures et de maladies, notamment en régénérant les organes et les membres manquants.\n\nIl s'agit d'un modèle de luxe avec des garnitures incrustées d'or et un matelas en mousse à mémoire de forme imprégné de gel : il permet un diagnostic et un traitement plus rapides, mais nécessite une plus grande consommation d'énergie.</MedPodLux.description>
+
+</LanguageData>

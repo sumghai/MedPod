@@ -2,12 +2,12 @@
 <LanguageData>
 
 	<!-- EN: carrying TargetA to TargetB. -->
-	<CarryToMedPod.reportString>Transporter TargetA vers TargetB.</CarryToMedPod.reportString>
+	<CarryToMedPod.reportString>transporte TargetA vers TargetB.</CarryToMedPod.reportString>
 
 	<!-- EN: Receiving treatment in TargetA. -->
-	<PatientGoToMedPod.reportString>Reçoit des soins dans TargetA.</PatientGoToMedPod.reportString>
+	<PatientGoToMedPod.reportString>reçoit un traitement au TargetA.</PatientGoToMedPod.reportString>
 	
 	<!-- EN: rescuing TargetA to TargetB. -->
-	<RescueToMedPod.reportString>Secourir TargetA vers TargetB.</RescueToMedPod.reportString>
+	<RescueToMedPod.reportString>porte secours à TargetA et l'emmène vers TargetB.</RescueToMedPod.reportString>
 
 </LanguageData>

@@ -2,9 +2,9 @@
 <LanguageData>
 
 	<!-- EN: Isolinear Processor -->
-	<IsolinearProcessor.label>Processeur Isolinéaire</IsolinearProcessor.label>
+	<IsolinearProcessor.label>processeur isolinéaire</IsolinearProcessor.label>
 
 	<!-- EN: A high-density optical computational module with advanced data extrapolation and processing capabilities. The key component of MedPods. -->
-	<IsolinearProcessor.description>Un module de calcul optique à haute densité, doté de capacités avancées d’extrapolation et de traitement des données. Le composant clé des MedPods.</IsolinearProcessor.description>
+	<IsolinearProcessor.description>Un module de calcul optique à haute densité, doté de capacités avancées d'extrapolation et de traitement des données. Le composant clé des MedPods.</IsolinearProcessor.description>
 
 </LanguageData>

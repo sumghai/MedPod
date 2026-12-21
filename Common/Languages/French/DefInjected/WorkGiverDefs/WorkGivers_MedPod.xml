@@ -2,55 +2,55 @@
 <LanguageData>
 
 	<!-- EN: go to MedPod for emergency treatment -->
-	<MedPodPatientGoToMedPodEmergency.label>Aller au MedPod pour recevoir des soins d'urgence</MedPodPatientGoToMedPodEmergency.label>
+	<MedPodPatientGoToMedPodEmergency.label>aller au MedPod pour recevoir un traitement d'urgence</MedPodPatientGoToMedPodEmergency.label>
 	
 	<!-- EN: receiving treatment in -->
-	<MedPodPatientGoToMedPodEmergency.gerund>Reçoit des soins dans</MedPodPatientGoToMedPodEmergency.gerund>
+	<MedPodPatientGoToMedPodEmergency.gerund>reçoit un traitement au</MedPodPatientGoToMedPodEmergency.gerund>
 	
 	<!-- EN: receive treatment in -->
-	<MedPodPatientGoToMedPodEmergency.verb>recevoir des soins dans</MedPodPatientGoToMedPodEmergency.verb>
+	<MedPodPatientGoToMedPodEmergency.verb>recevoir un traitement au</MedPodPatientGoToMedPodEmergency.verb>
 	
 	<!-- EN: rescue downed allies to MedPod -->
-	<MedPodDoctorRescueToMedPod.label>Transporter les alliés inconscients jusqu'au MedPod</MedPodDoctorRescueToMedPod.label>
+	<MedPodDoctorRescueToMedPod.label>secourir et ramener les alliés au MedPod</MedPodDoctorRescueToMedPod.label>
 	
 	<!-- EN: rescuing -->
-	<MedPodDoctorRescueToMedPod.gerund>Transport de</MedPodDoctorRescueToMedPod.gerund>
+	<MedPodDoctorRescueToMedPod.gerund>porte secours</MedPodDoctorRescueToMedPod.gerund>
 	
 	<!-- EN: rescue -->
-	<MedPodDoctorRescueToMedPod.verb>transporter</MedPodDoctorRescueToMedPod.verb>
+	<MedPodDoctorRescueToMedPod.verb>secourir</MedPodDoctorRescueToMedPod.verb>
 	
 	<!-- EN: carry patients from bed to MedPod -->
-	<MedPodDoctorCarryFromBedToMedPod.label>Transporter les patients de leur lit au MedPod</MedPodDoctorCarryFromBedToMedPod.label>
+	<MedPodDoctorCarryFromBedToMedPod.label>transporter les patients du lit au MedPod</MedPodDoctorCarryFromBedToMedPod.label>
 	
 	<!-- EN: carrying -->
-	<MedPodDoctorCarryFromBedToMedPod.gerund>Transport de</MedPodDoctorCarryFromBedToMedPod.gerund>
+	<MedPodDoctorCarryFromBedToMedPod.gerund>transporte</MedPodDoctorCarryFromBedToMedPod.gerund>
 	
 	<!-- EN: carry -->
 	<MedPodDoctorCarryFromBedToMedPod.verb>transporter</MedPodDoctorCarryFromBedToMedPod.verb>
 	
 	<!-- EN: go to MedPod for treatment -->
-	<MedPodPatientGoToMedPodTreatment.label>Aller au MedPod pour recevoir des soins</MedPodPatientGoToMedPodTreatment.label>
+	<MedPodPatientGoToMedPodTreatment.label>aller au MedPod pour recevoir un traitement</MedPodPatientGoToMedPodTreatment.label>
 	
 	<!-- EN: receiving treatment in -->
-	<MedPodPatientGoToMedPodTreatment.gerund>Reçoit des soins dans</MedPodPatientGoToMedPodTreatment.gerund>
+	<MedPodPatientGoToMedPodTreatment.gerund>reçoit un traitement au</MedPodPatientGoToMedPodTreatment.gerund>
 	
 	<!-- EN: receive treatment in -->
-	<MedPodPatientGoToMedPodTreatment.verb>recevoir des soins dans</MedPodPatientGoToMedPodTreatment.verb>
+	<MedPodPatientGoToMedPodTreatment.verb>recevoir un traitement au</MedPodPatientGoToMedPodTreatment.verb>
 	
 	<!-- EN: rescue downed prisoner to MedPod -->
-	<MedPodWardenRescueToMedPod.label>Transporter les prisonniers inconscients jusqu'au MedPod</MedPodWardenRescueToMedPod.label>
+	<MedPodWardenRescueToMedPod.label>secourir et ramener le prisonnier au MedPod</MedPodWardenRescueToMedPod.label>
 	
 	<!-- EN: rescuing -->
-	<MedPodWardenRescueToMedPod.gerund>Transport de</MedPodWardenRescueToMedPod.gerund>
+	<MedPodWardenRescueToMedPod.gerund>porte secours</MedPodWardenRescueToMedPod.gerund>
 	
 	<!-- EN: rescue -->
-	<MedPodWardenRescueToMedPod.verb>transporter</MedPodWardenRescueToMedPod.verb>
+	<MedPodWardenRescueToMedPod.verb>secourir</MedPodWardenRescueToMedPod.verb>
 	
 	<!-- EN: carry prisoners from bed to MedPod -->
-	<MedPodWardenCarryFromBedToMedPod.label>Transporter les prisonniers de leur lit au MedPod</MedPodWardenCarryFromBedToMedPod.label>
+	<MedPodWardenCarryFromBedToMedPod.label>transporter les prisonniers du lit au MedPod</MedPodWardenCarryFromBedToMedPod.label>
 	
 	<!-- EN: carrying -->
-	<MedPodWardenCarryFromBedToMedPod.gerund>Transport de</MedPodWardenCarryFromBedToMedPod.gerund>
+	<MedPodWardenCarryFromBedToMedPod.gerund>transporte</MedPodWardenCarryFromBedToMedPod.gerund>
 	
 	<!-- EN: carry -->
 	<MedPodWardenCarryFromBedToMedPod.verb>transporter</MedPodWardenCarryFromBedToMedPod.verb>
